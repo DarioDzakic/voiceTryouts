@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="at.fh.burgenland.controller.Controller">
+   <children>
+      <Label layoutX="35.0" layoutY="33.0" text="WELCOME TO MY TRYOUTS">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Label>
+      <Button layoutX="44.0" layoutY="177.0" mnemonicParsing="false" onAction="#switchToProfile" text="To the profile">
+         <font>
+            <Font size="29.0" />
+         </font></Button>
+      <Button layoutX="367.0" layoutY="177.0" mnemonicParsing="false" onAction="#switchToTarsos" text="To Tarsos">
+         <font>
+            <Font size="29.0" />
+         </font></Button>
+   </children>
+</AnchorPane>

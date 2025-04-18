@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.canvas.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="at.fh.burgenland.controller.TarsosController">
+   <children>
+      <Canvas fx:id="canvas" height="285.0" layoutX="37.0" layoutY="69.0" width="526.0" />
+      <Label layoutX="69.0" layoutY="23.0" text="Tarsos">
+         <font>
+            <Font size="31.0" />
+         </font>
+      </Label>
+      <Button layoutX="14.0" layoutY="365.0" mnemonicParsing="false" onAction="#switchWelcome" text="Back to Welcome" />
+      <Label fx:id="current" layoutX="374.0" layoutY="46.0" text="Current Value: " />
+   </children>
+</AnchorPane>
